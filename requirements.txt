@@ -1,0 +1,16 @@
+# ============================================================
+#   Learnflu AI Chatbot – Python Dependencies
+#   Install with:  pip install -r requirements.txt
+# ============================================================
+
+# Machine Learning & Feature Engineering
+scikit-learn>=1.1.0
+
+# Numerical Computing
+numpy>=1.23.0
+
+# Visualization (confusion matrix)
+matplotlib>=3.5.0
+
+# Note: All NLP preprocessing is implemented in pure Python
+# (src/preprocessor.py) — no NLTK installation required.

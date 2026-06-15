@@ -1,0 +1,114 @@
+{
+  "intents": [
+    {
+      "tag": "prime_minister",
+      "patterns": [
+        "Who is our Prime Minister?",
+        "Who is the PM of India?",
+        "Tell me the Prime Minister of India",
+        "Current Prime Minister of India",
+        "PM of India"
+      ],
+      "response": "Narendra Modi is the Prime Minister of India."
+    },
+    {
+      "tag": "dhoni",
+      "patterns": [
+        "Tell me about Dhoni",
+        "Who is Dhoni?",
+        "Information about MS Dhoni",
+        "Who is MS Dhoni?",
+        "About Dhoni"
+      ],
+      "response": "MS Dhoni is a former Indian cricket captain and one of the most successful wicket-keeper batsmen."
+    },
+    {
+      "tag": "startup",
+      "patterns": [
+        "How to start a startup?",
+        "Startup guide",
+        "How can I build a startup?",
+        "Steps to start a startup",
+        "How to launch a startup"
+      ],
+      "response": "Identify a problem, validate your idea, build an MVP, and acquire customers."
+    },
+    {
+      "tag": "future_sectors",
+      "patterns": [
+        "Which sectors will boom in the next 10 years?",
+        "Future growing industries",
+        "Best sectors for future",
+        "Which industry has the best future?",
+        "Growing sectors in future"
+      ],
+      "response": "AI, Cybersecurity, Renewable Energy, Healthcare Technology, and Robotics are expected to grow significantly."
+    },
+    {
+      "tag": "travel_india",
+      "patterns": [
+        "Good places to travel in India",
+        "Best tourist places in India",
+        "Travel destinations in India",
+        "Where to travel in India?",
+        "Top places to visit in India"
+      ],
+      "response": "Kashmir, Goa, Kerala, Ladakh, Jaipur, and Andaman Islands are popular destinations."
+    },
+    {
+      "tag": "ai_meaning",
+      "patterns": [
+        "What is AI?",
+        "Define Artificial Intelligence",
+        "AI meaning",
+        "Explain AI",
+        "What does AI mean?"
+      ],
+      "response": "Artificial Intelligence is the simulation of human intelligence by machines."
+    },
+    {
+      "tag": "machine_learning_meaning",
+      "patterns": [
+        "What is Machine Learning?",
+        "Define Machine Learning",
+        "ML meaning",
+        "Explain Machine Learning",
+        "What does ML mean?"
+      ],
+      "response": "Machine Learning is a subset of AI that enables systems to learn from data without explicit programming."
+    },
+    {
+      "tag": "data_science_scope",
+      "patterns": [
+        "What is the scope of Data Science?",
+        "Data Science career opportunities",
+        "Future of Data Science",
+        "Is Data Science a good career?",
+        "Data Science scope in India"
+      ],
+      "response": "Data Science offers opportunities in analytics, AI, machine learning, business intelligence, and research."
+    },
+    {
+      "tag": "cybersecurity_importance",
+      "patterns": [
+        "Why is cybersecurity important?",
+        "Importance of cybersecurity",
+        "Cybersecurity benefits",
+        "Why do we need cybersecurity?",
+        "What is the need for cybersecurity?"
+      ],
+      "response": "Cybersecurity protects systems, networks, and data from digital attacks and threats."
+    },
+    {
+      "tag": "best_programming_language",
+      "patterns": [
+        "Best programming language",
+        "Which programming language should I learn?",
+        "Top programming language",
+        "Which language is best for beginners?",
+        "What programming language to learn first?"
+      ],
+      "response": "Python is widely recommended because of its simplicity, versatility, and strong industry demand."
+    }
+  ]
+}
